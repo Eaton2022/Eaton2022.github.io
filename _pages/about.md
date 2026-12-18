@@ -10,24 +10,22 @@ redirect_from:
 
 <section class="hero" id="about" aria-labelledby="hero-title">
   <div class="hero-copy">
-    <p class="affiliation">ASC Lab <span></span> Xiamen University</p>
-    <p class="greeting">Hello, I’m 👋</p>
-    <h1 id="hero-title">Yidong <em>Chen.</em></h1>
+    <h1 id="hero-title">Yidong Chen</h1>
+    <p class="affiliation">Ph.D. student · ASC Lab, Xiamen University</p>
     <p class="research-line">3D Localization &amp; Artificial Intelligence</p>
     <p class="intro">I am a Ph.D. student at Xiamen University (since Fall 2024), working in the <a href="https://asc.xmu.edu.cn/">ASC Lab</a> under the supervision of Professor <a href="https://asc.xmu.edu.cn/t/wangcheng">Cheng Wang</a>. During my graduate studies, I was advised by Professors <a href="https://cec.jmu.edu.cn/info/1008/4200.htm">Zongyue Wang</a> and <a href="https://cec.jmu.edu.cn/info/1008/4123.htm">Guorong Cai</a>. I am from Minqing, Fuzhou, Fujian Province.</p>
     <p class="intro">I welcome collaborations and discussions with fellow researchers.</p>
     <div class="contact-links">
-      <a class="contact-primary" href="mailto:chenyidong@stu.xmu.edu.cn">Email me <span aria-hidden="true">↗</span></a>
-      <a href="https://scholar.google.cz/citations?user=Jhkx-g4AAAAJ&amp;hl=zh-CN">Google Scholar ↗</a>
-      <a href="https://github.com/Eaton2022">GitHub ↗</a>
-      <a href="https://orcid.org/0000-0001-6839-661X">ORCID ↗</a>
-      <a href="https://asc.xmu.edu.cn/t/chenyidong">Lab profile ↗</a>
+      <a class="contact-primary" href="mailto:chenyidong@stu.xmu.edu.cn">Email</a>
+      <a href="https://scholar.google.cz/citations?user=Jhkx-g4AAAAJ&amp;hl=zh-CN">Google Scholar</a>
+      <a href="https://github.com/Eaton2022">GitHub</a>
+      <a href="https://orcid.org/0000-0001-6839-661X">ORCID</a>
+      <a href="https://asc.xmu.edu.cn/t/chenyidong">Lab profile</a>
     </div>
   </div>
   <div class="photo-collage" aria-label="Portrait and personal photographs">
     <figure class="portrait">
       <div class="portrait-image"><img src="{{ '/images/cyd3.jpg' | relative_url }}" alt="Portrait of Yidong Chen" fetchpriority="high"></div>
-      <figcaption>Yidong Chen · Xiamen, China</figcaption>
     </figure>
     <figure class="snapshot snapshot-night">
       <img src="{{ '/images/cyd2.jpg' | relative_url }}" alt="Yidong Chen beside a canal at night">
@@ -38,26 +36,25 @@ redirect_from:
   </div>
 </section>
 
-<a class="latest-announcement" href="#dial"><span class="announcement-icon" aria-hidden="true">✳</span><span><strong>DIAL accepted to ICLR 2027!</strong><br><small>Drift-aware continual alignment for implicit LiDAR localization</small></span><span class="announcement-arrow" aria-hidden="true">↗</span></a>
 
 <section id="news" class="section news-section" aria-labelledby="news-title">
-  <div class="section-heading"><h2 id="news-title">News<span>.</span></h2></div>
+  <div class="section-heading"><h2 id="news-title">News</h2></div>
   <ul class="news-list">
-    <li class="latest-news"><time datetime="2026-12">2026.12</time><span>Our first-author paper <a href="#dial">DIAL</a> is accepted to ICLR 2027 (CCF-A)! 🎉</span></li>
+    <li class="latest-news"><time datetime="2026-12">2026.12</time><span>Our first-author paper <a href="#dial">DIAL</a> is accepted to ICLR 2027 (CCF-A).</span></li>
     <li><time datetime="2026-01">2026.01</time><span>硕士毕业论文被评为2024年福建省研究生优秀学位论文</span></li>
-    <li><time datetime="2025-07">2025.07</time><span>one conference paper is accepted to ACM MM 2025 (CCF-A, Core A*, First Author)</span></li>
-    <li><time datetime="2025-01">2025.01</time><span>one journal paper is accepted to IEEE TGRS (CAS Rank Q1, Top, CCF-B, First Author)</span></li>
-    <li><time datetime="2024-08">2024.08</time><span>one journal paper is accepted to IEEE TCSVT (CAS Rank Q1, Top, CCF-B, other Author)</span></li>
-    <li><time datetime="2024-03">2024.03</time><span>one journal paper is accepted to JAG (CAS Rank Q1, Top, First Author)</span></li>
-    <li><time datetime="2024-01">2024.01</time><span>one journal paper is accepted to JAG (CAS Rank Q1, Top, First Author)</span></li>
-    <li><time datetime="2023-02">2023.02</time><span>one journal paper is accepted to IEEE TGRS (CAS Rank Q1, Top, CCF-B, Co-First Author)</span></li>
+    <li><time datetime="2025-07">2025.07</time><span>One conference paper was accepted to ACM MM 2025 (CCF-A, Core A*, First Author)</span></li>
+    <li><time datetime="2025-01">2025.01</time><span>One journal paper was accepted to IEEE TGRS (CAS Rank Q1, Top, CCF-B, First Author)</span></li>
+    <li><time datetime="2024-08">2024.08</time><span>One journal paper was accepted to IEEE TCSVT (CAS Rank Q1, Top, CCF-B, other Author)</span></li>
+    <li><time datetime="2024-03">2024.03</time><span>One journal paper was accepted to JAG (CAS Rank Q1, Top, First Author)</span></li>
+    <li><time datetime="2024-01">2024.01</time><span>One journal paper was accepted to JAG (CAS Rank Q1, Top, First Author)</span></li>
+    <li><time datetime="2023-02">2023.02</time><span>One journal paper was accepted to IEEE TGRS (CAS Rank Q1, Top, CCF-B, Co-First Author)</span></li>
   </ul>
 </section>
 
 <section id="publications" class="section publications-section" aria-labelledby="publications-title">
   <div class="publications-heading">
-    <h2 id="publications-title">Publications<span>.</span></h2>
-    <a href="https://scholar.google.cz/citations?user=Jhkx-g4AAAAJ&amp;hl=zh-CN">Google Scholar ↗</a>
+    <h2 id="publications-title">Publications</h2>
+    <a href="https://scholar.google.cz/citations?user=Jhkx-g4AAAAJ&amp;hl=zh-CN">Google Scholar</a>
   </div>
   <p class="publication-note">* Equal contribution · ✉ Corresponding author</p>
   <div class="papers">
@@ -128,7 +125,7 @@ redirect_from:
 </section>
 
 <section id="service" class="section service-section" aria-labelledby="service-title">
-  <div class="section-heading"><h2 id="service-title">Academic<br>service<span>.</span></h2></div>
+  <div class="section-heading"><h2 id="service-title">Academic service</h2></div>
   <div class="service-content">
     <div><h3>Peer review</h3><ul><li>IEEE Transactions on Intelligent Transportation Systems</li><li>IEEE Transactions on Circuits and Systems for Video Technology</li><li>IEEE Transactions on Audio, Speech, and Language Processing</li></ul></div>
   </div>
