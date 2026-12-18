@@ -65,7 +65,7 @@ h2 { font-size: clamp(42px, 5vw, 60px); }
 .paper-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
 .paper-links a { border: 1px solid #bfc0cf; padding: 3px 12px; border-radius: 16px; font-size: 12px; font-weight: 600; }
 .paper-links a:hover { background: #e9e8f0; text-decoration: none; }
-.service-content { display: grid; gap: 24px; grid-template-columns: 1.2fr 1fr; }
+.service-content { display: grid; gap: 24px; }
 .service-content h3 { color: var(--accent); font-size: 15px; margin: 0 0 10px; }
 .service-content ul { margin: 0; padding-left: 18px; }
 .service-content p, .service-content li { font-size: 14px; margin: 0 0 8px; }
@@ -76,7 +76,6 @@ h2 { font-size: clamp(42px, 5vw, 60px); }
   .header-contact { display: none; }
   .hero { gap: 34px; grid-template-columns: minmax(0,1fr) 200px; padding: 54px 0; }
   .news-section, .service-section { grid-template-columns: 170px minmax(0,1fr); gap: 24px; }
-  .service-content { grid-template-columns: 1fr; }
 }
 @media (max-width: 620px) {
   html { scroll-padding-top: 115px; }

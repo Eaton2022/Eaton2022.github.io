@@ -64,7 +64,7 @@ redirect_from:
   <article class="paper">
     <div class="paper-image"><img src="{{ '/mm.png' | relative_url }}" alt="Research figure for Unleashing the Power of Data Generation in One-Pass Outdoor LiDAR Localization" loading="lazy"></div>
     <div class="paper-text">
-      <p class="venue">ACM MM · 2025</p>
+      <p class="venue">ACM MM · 2025 <span class="rank-pill">CCF-A</span></p>
       <h3>Unleashing the Power of Data Generation in One-Pass Outdoor LiDAR Localization</h3>
       <p class="authors"><strong>Yidong Chen</strong>, Qi Li, Yuyang Yang, Wen Li, Sheng Ao, Cheng Wang 
   <sup>✉</sup></p>
@@ -122,7 +122,6 @@ redirect_from:
 <section id="service" class="section service-section" aria-labelledby="service-title">
   <div class="section-heading"><h2 id="service-title">Academic<br>service<span>.</span></h2></div>
   <div class="service-content">
-    <div><h3>Peer review</h3><ul><li>IEEE Transactions on Intelligent Transportation Systems</li><li>IEEE Transactions on Circuits and Systems for Video Technology</li></ul></div>
-    <div><h3>Teaching assistant</h3><p>Machine Learning, Xiamen University<br><span class="muted">Fall 2025</span></p></div>
+    <div><h3>Peer review</h3><ul><li>IEEE Transactions on Intelligent Transportation Systems</li><li>IEEE Transactions on Circuits and Systems for Video Technology</li><li>IEEE Transactions on Audio, Speech, and Language Processing</li></ul></div>
   </div>
 </section>
