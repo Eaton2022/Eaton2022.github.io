@@ -24,10 +24,18 @@ redirect_from:
       <a href="https://asc.xmu.edu.cn/t/chenyidong">Lab profile ↗</a>
     </div>
   </div>
-  <figure class="portrait">
-    <div class="portrait-image"><img src="{{ '/images/cyd3.jpg' | relative_url }}" alt="Portrait of Yidong Chen" fetchpriority="high"></div>
-    <figcaption><span>Yidong Chen</span><span>Xiamen, China</span></figcaption>
-  </figure>
+  <div class="photo-collage" aria-label="Portrait and personal photographs">
+    <figure class="portrait">
+      <div class="portrait-image"><img src="{{ '/images/cyd3.jpg' | relative_url }}" alt="Portrait of Yidong Chen" fetchpriority="high"></div>
+      <figcaption>Yidong Chen · Xiamen, China</figcaption>
+    </figure>
+    <figure class="snapshot snapshot-night">
+      <img src="{{ '/images/cyd2.jpg' | relative_url }}" alt="Yidong Chen beside a canal at night">
+    </figure>
+    <figure class="snapshot snapshot-heart">
+      <img src="{{ '/images/cyd.jpg' | relative_url }}" alt="Yidong Chen making a heart gesture on a lively street">
+    </figure>
+  </div>
 </section>
 
 <a class="latest-announcement" href="#dial"><span class="announcement-icon" aria-hidden="true">✳</span><span><strong>DIAL accepted to ICLR 2027!</strong><br><small>Drift-aware continual alignment for implicit LiDAR localization</small></span><span class="announcement-arrow" aria-hidden="true">↗</span></a>
